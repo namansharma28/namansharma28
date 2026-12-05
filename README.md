@@ -6,9 +6,9 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=8B9CF6&center=true&vCenter=true&width=550&lines=Building+products%2C+not+just+projects.;Full-stack+%E2%86%92+AI+%E2%86%92+Infrastructure.;Turning+ideas+into+things+people+use(https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=17\&duration=3000\&pause=1000\&color=8B9CF6\&center=true\&vCenter=true\&width=550\&lines=Building+products%2C+not+just+projects.;Full-stack+%E2%86%92+AI+%E2%86%92+Infrastructure.;Turning+ideas+into+things+people+use)." alt="Typing SVG" />
 
-<p>   <a href="https://namansharma.in(https://namansharma.in)"><img src="https://img.shields.io/badge/Portfolio-namansharma.in-181825?style=flat-square&logo=googlechrome&logoColor=cba6f7(https://img.shields.io/badge/Portfolio-namansharma.in-181825?style=flat-square\&logo=googlechrome\&logoColor=cba6f7)" /></a>   <a href="https://www.linkedin.com/in/namansharma286(https://www.linkedin.com/in/namansharma286)"><img src="https://img.shields.io/badge/LinkedIn-Connect-181825?style=flat-square&logo=linkedin&logoColor=89b4fa(https://img.shields.io/badge/LinkedIn-Connect-181825?style=flat-square\&logo=linkedin\&logoColor=89b4fa)" /></a>   <a href="mailto\:your-email\@example.com"><img src="https://img.shields.io/badge/Email-Let(https://img.shields.io/badge/Email-Let)'s%20talk-181825?style=flat-square&logo=gmail&logoColor=f38ba8" /></a> </p>
+<p>   <a href="https://namansharma.in(https://namansharma.in)"><img src="https://img.shields.io/badge/Portfolio-namansharma.in-181825?style=flat-square&logo=googlechrome&logoColor=cba6f7(https://img.shields.io/badge/Portfolio-namansharma.in-181825?style=flat-square\&logo=googlechrome\&logoColor=cba6f7)" /></a>   <a href="https://www.linkedin.com/in/namansharma286(https://www.linkedin.com/in/namansharma286)"><img src="https://img.shields.io/badge/LinkedIn-Connect-181825?style=flat-square&logo=linkedin&logoColor=89b4fa(https://img.shields.io/badge/LinkedIn-Connect-181825?style=flat-square\&logo=linkedin\&logoColor=89b4fa)" /></a> </p>
 
-<img src="https://komarev.com/ghpvc/?username=namansharma28&style=flat-square&color=8b9cf6&label=PROFILE+VIEWS(https://komarev.com/ghpvc/?username=namansharma28\&style=flat-square\&color=8b9cf6\&label=PROFILE+VIEWS)" />
+<img src="https://komarev.com/ghpvc/?username=namansharma28&style=flat-square&color=8b9cf6&label=PROFILE+VIEWS(https://komarev.com/ghpvc/?username=namansharma28\&style=flat-square\&color=8b9cf6&label=PROFILE+VIEWS" />
 
 </div>
 
@@ -167,11 +167,7 @@ LLM Applications · Prompt Engineering · Agentic Workflows · Pydantic
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=namansharma28&show_icons=true&hide_border=true&bg_color=0d1117&title_color=8b9cf6&icon_color=cba6f7&text_color=cdd6f4&rank_icon=github(https://github-readme-stats.vercel.app/api?username=namansharma28\&show_icons=true\&hide_border=true\&bg_color=0d1117\&title_color=8b9cf6\&icon_color=cba6f7\&text_color=cdd6f4\&rank_icon=github)" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=namansharma28&layout=compact&hide_border=true&bg_color=0d1117&title_color=8b9cf6&text_color=cdd6f4(https://github-readme-stats.vercel.app/api/top-langs/?username=namansharma28\&layout=compact\&hide_border=true\&bg_color=0d1117\&title_color=8b9cf6\&text_color=cdd6f4)" />
-
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=namansharma28&hide_border=true&background=0d1117&ring=8b9cf6&fire=f38ba8&currStreakLabel=cba6f7&sideLabels=cdd6f4&dates=9399b2(https://github-readme-streak-stats.herokuapp.com/?user=namansharma28\&hide_border=true\&background=0d1117\&ring=8b9cf6\&fire=f38ba8\&currStreakLabel=cba6f7\&sideLabels=cdd6f4\&dates=9399b2)" />
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=namansharma28&hide_border=true&background=0d11EE&ring=8b9cf6&fire=f38ba8&currStreakLabel=cba6f7&sideLabels=cdd6f4&dates=9399b2(https://github-readme-streak-stats.herokuapp.com/?user=namansharma28\&hide_border=true\&background=0d11EE\&ring=8b9cf6\&fire=f38ba8\&currStreakLabel=cba6f7\&sideLabels=cdd6f4\&dates=9399b2)" />
 
 </div>
 
