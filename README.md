@@ -1,64 +1,198 @@
-### Hey there! 👋 I'm Naman  
-🚀 **Full-Stack Developer | ML Enthusiast | Product Builder**
+&#x20;\<div align="center">
 
-I'm a developer passionate about turning ideas into products that solve real problems. I specialize in building performant full-stack applications and integrating machine learning where it makes the most impact.
+# Naman Sharma
 
----
+### `Software Engineer` · `Product Builder` · `Tech Enthusiast`
 
-### 🚀 Featured Project
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=8B9CF6&center=true&vCenter=true&width=550&lines=Building+products%2C+not+just+projects.;Full-stack+%E2%86%92+AI+%E2%86%92+Infrastructure.;Turning+ideas+into+things+people+use](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=17\&duration=3000\&pause=1000\&color=8B9CF6\&center=true\&vCenter=true\&width=550\&lines=Building+products%2C+not+just+projects.;Full-stack+%E2%86%92+AI+%E2%86%92+Infrastructure.;Turning+ideas+into+things+people+use)." alt="Typing SVG" />
 
-#### 🧑‍💼 [TeamLane](https://teamlane.vercel.app) – Collaborative Workspace App  
-A real-time productivity platform built for teams to manage work efficiently.  
-Includes Kanban boards, shared notes, chat, role-based access, and team dashboards.  
-_Stack: Next.js (App Router), TypeScript, TailwindCSS, Shadcn/UI, MongoDB, NextAuth.js, WebSocket (Socket.IO)_
+\<p>   \<a href="[https://namanweb.me](https://namanweb.me)">\<img src="[https://img.shields.io/badge/Portfolio-namanweb.me-181825?style=flat-square&logo=googlechrome&logoColor=cba6f7](https://img.shields.io/badge/Portfolio-namanweb.me-181825?style=flat-square\&logo=googlechrome\&logoColor=cba6f7)" />\</a>   \<a href="[https://www.linkedin.com/in/namansharma286](https://www.linkedin.com/in/namansharma286)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-181825?style=flat-square&logo=linkedin&logoColor=89b4fa](https://img.shields.io/badge/LinkedIn-Connect-181825?style=flat-square\&logo=linkedin\&logoColor=89b4fa)" />\</a>   \<a href="mailto\:your-email\@example.com">\<img src="[https://img.shields.io/badge/Email-Let](https://img.shields.io/badge/Email-Let)'s%20talk-181825?style=flat-square&logo=gmail&logoColor=f38ba8" />\</a> \</p>
 
----
+\<img src="[https://komarev.com/ghpvc/?username=namansharma28&style=flat-square&color=8b9cf6&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=namansharma28\&style=flat-square\&color=8b9cf6\&label=PROFILE+VIEWS)" />
 
-### 🧠 ML Projects
-
-- **📈 Stock Market Predictor**  
-  LSTM & Linear Regression-based forecasting for stock prices with historical trend visualization.  
-  _Stack: Streamlit, Pandas, TensorFlow, Scikit-learn_
-
-- **🩺 Symptom-Based Disease Predictor**  
-  Predicts likely diseases based on user-input symptoms using Random Forest/Decision Tree models.  
-  _Stack: Python, Flask, ML (Sklearn), Pandas_
+\</div>
 
 ---
 
-### 🛠️ Tech Stack
+```yaml
+name: Naman Sharma
+location: India
+education: B.Tech CSE (AI & ML)
+interests:
+  - Software Engineering
+  - Full-Stack Product Development
+  - Agentic AI & LLM Applications
+  - Cloud, DevOps & Infrastructure
+  - Developer Tools & Open Source
+philosophy: "Understand deeply. Build thoughtfully. Ship relentlessly."
+```
 
-**Frontend**  
-- Next.js (App Router), React.js, TypeScript, TailwindCSS, Shadcn/UI  
+## `$ whoami`
 
-**Backend**  
-- Node.js, Express.js, Python (Flask), REST APIs  
+I'm a software developer interested in building things that solve actual problems.
 
-**Database**  
-- MongoDB, Sanity.io, Firebase  
+My work revolves around the intersection of **software engineering, product development, and emerging technologies**. I enjoy going beyond the surface level — understanding how systems work, designing their architecture, and taking ideas all the way from an initial prototype to a deployed product.
 
-**Machine Learning**  
-- Scikit-learn, TensorFlow, LSTM, Random Forest, Pandas, NumPy  
+Currently exploring the worlds of **Agentic AI, backend engineering, distributed systems, and cloud-native infrastructure** while continuing to sharpen my computer science fundamentals.
 
-**Dev Tools**  
-- Git & GitHub, Vercel, Railway, Postman, VS Code  
-
----
-
-### 💡 What I'm Up To
-- 🧪 Training ML models and deploying them in real-world apps  
-- ⚒️ Building full-stack products from scratch (MVP → Launch)  
-- 🎯 Participating in hackathons to sharpen execution speed  
-- 🧩 Solving real-world problems with technology and design  
+I believe good engineering isn't just about writing code. It's about making things work, making them scale, and making them matter.
 
 ---
 
-### 📬 Let’s Connect!
-- 💼 [LinkedIn](https://www.linkedin.com/in/namansharma286)
+## `01 / Selected Work`
 
-> _"Build fast. Learn faster. Ship impact."_ 🚀
+A few things I've built, shipped, or actively worked on.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://canvasjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" alt="canvasjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+\<table> \<tr> \<td width="50%" valign="top">
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=namansharma28&show_icons=true&locale=en&layout=compact" alt="namansharma28" /></p>
+### ◈ Gravitas
+
+**Event & Community Management Platform**
+
+A platform for creating communities, managing events, and engaging users.
+
+- 500+ users
+- Event & community management
+- Forms, quizzes & leaderboards
+- QR-based attendance
+- Analytics & role-based dashboards
+
+`Next.js` `TypeScript` `MongoDB` `Redis`
+
+[↗ Live Project](https://gravitas.page)
+
+\</td>
+\<td width="50%" valign="top">
+
+### ◈ Nucleon CLI
+
+**Developer Productivity Tool**
+
+A globally installable CLI built to simplify everyday development workflows.
+
+- Project initialization
+- Codebase analysis
+- Git commit assistance
+- Repository statistics
+- Developer-focused utilities
+
+`TypeScript` `Node.js` `Commander.js`
+
+[↗ GitHub Repository](https://github.com/namansharma28/nucleon)
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+### ◈ TeamLane
+
+**Real-Time Collaborative Workspace**
+
+A workspace for teams to organize tasks and collaborate.
+
+- Kanban boards
+- Real-time team chat
+- Shared notes
+- Role-based access
+- Team dashboards
+
+`Next.js` `TypeScript` `MongoDB` `Socket.IO`
+
+[↗ Live Project](https://teamlane.vercel.app)
+
+\</td> \<td width="50%" valign="top">
+
+### ◈ More Experiments
+
+**Learning by Building**
+
+Exploring ideas across software, machine learning, and developer tooling.
+
+- Neural Network Tuner
+- Sketch2Real
+- AyurHealth.AI
+- MedPredict
+
+`Python` `PyTorch` `Scikit-learn` `Next.js`
+
+\</td> \</tr> \</table>
+
+---
+
+## `02 / Technical Arsenal`
+
+Technologies I work with, experiment with, and continuously explore.
+
+**Languages & Core**
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=cpp,go,python,typescript,javascript,java,bash&theme=dark](https://skillicons.dev/icons?i=cpp,go,python,typescript,javascript,java,bash\&theme=dark)" />
+\</p>
+
+**Frontend & Product Engineering**
+
+\<p> \<img src="[https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css,figma&theme=dark](https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css,figma\&theme=dark)" /> \</p>
+
+**Backend & Data**
+
+\<p> \<img src="[https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,redis,firebase&theme=dark](https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,redis,firebase\&theme=dark)" /> \</p>
+
+**AI / ML & Automation**
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark](https://skillicons.dev/icons?i=pytorch,sklearn\&theme=dark)" />
+\</p>
+
+LLM Applications · Prompt Engineering · Agentic Workflows · Pydantic
+
+**Infrastructure & Developer Tools**
+
+\<p> \<img src="[https://skillicons.dev/icons?i=linux,docker,kubernetes,aws,git,github,postman,vercel&theme=dark](https://skillicons.dev/icons?i=linux,docker,kubernetes,aws,git,github,postman,vercel\&theme=dark)" /> \</p>
+
+---
+
+## `03 / Beyond the Code`
+
+- Building and maintaining real-world software products.
+- Exploring agentic AI and intelligent automation.
+- Learning cloud-native architecture, containers & orchestration.
+- Working with Linux and understanding systems at a deeper level.
+- Exploring open-source development and developer tooling.
+- Constantly improving through experimentation and shipping.
+
+---
+
+## `04 / GitHub Activity`
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=namansharma28&show_icons=true&hide_border=true&bg_color=0d1117&title_color=8b9cf6&icon_color=cba6f7&text_color=cdd6f4&rank_icon=github](https://github-readme-stats.vercel.app/api?username=namansharma28\&show_icons=true\&hide_border=true\&bg_color=0d1117\&title_color=8b9cf6\&icon_color=cba6f7\&text_color=cdd6f4\&rank_icon=github)" />
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=namansharma28&layout=compact&hide_border=true&bg_color=0d1117&title_color=8b9cf6&text_color=cdd6f4](https://github-readme-stats.vercel.app/api/top-langs/?username=namansharma28\&layout=compact\&hide_border=true\&bg_color=0d1117\&title_color=8b9cf6\&text_color=cdd6f4)" />
+
+\<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=namansharma28&hide_border=true&background=0d1117&ring=8b9cf6&fire=f38ba8&currStreakLabel=cba6f7&sideLabels=cdd6f4&dates=9399b2](https://github-readme-streak-stats.herokuapp.com/?user=namansharma28\&hide_border=true\&background=0d1117\&ring=8b9cf6\&fire=f38ba8\&currStreakLabel=cba6f7\&sideLabels=cdd6f4\&dates=9399b2)" />
+
+\</div>
+
+---
+
+\<div align="center">
+
+### `Always building. Always learning.`
+
+*The best way to predict the future is to build it.*
+
+\<br/>
+
+**Have an interesting idea or want to collaborate? Let's connect.**
+
+\<a href="[https://namanweb.me](https://namansharma.in)">Portfolio\</a>  · 
+\<a href="[https://www.linkedin.com/in/namansharma286](https://www.linkedin.com/in/namansharma286)">LinkedIn\</a>  · 
+\<a href="[https://github.com/namansharma28](https://github.com/namansharma28)">GitHub\</a>
+
+\<br/>
+
+\<sub>Designed with curiosity & a little too much coffee ☕\</sub>
+
+\</div>
