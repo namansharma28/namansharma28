@@ -59,7 +59,7 @@ A platform for creating communities, managing events, and engaging users.
 
 `Next.js` `TypeScript` `MongoDB` `Redis`
 
-[↗ Live Project](https://gravitas.page)
+[↗ Live Project](https://gravitas.grafene.in)
 
 </td>
 <td width="50%" valign="top">
@@ -78,7 +78,7 @@ A globally installable CLI built to simplify everyday development workflows.
 
 `TypeScript` `Node.js` `Commander.js`
 
-[↗ GitHub Repository](https://github.com/namansharma28/nucleon)
+[↗ GitHub Repository](https://www.npmjs.com/package/nucleon-cli)
 
 </td>
 </tr>
@@ -99,7 +99,7 @@ A workspace for teams to organize tasks and collaborate.
 
 `Next.js` `TypeScript` `MongoDB` `Socket.IO`
 
-[↗ Live Project](https://teamlane.vercel.app)
+[↗ Live Project](https://teamlane.grafene.in)
 
 </td> <td width="50%" valign="top">
 
