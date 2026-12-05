@@ -78,7 +78,7 @@ A globally installable CLI built to simplify everyday development workflows.
 
 `TypeScript` `Node.js` `Commander.js`
 
-[↗ GitHub Repository](https://www.npmjs.com/package/nucleon-cli)
+[↗ NPM Package](https://www.npmjs.com/package/nucleon-cli)
 
 </td>
 </tr>
@@ -127,7 +127,7 @@ Technologies I work with, experiment with, and continuously explore.
 **Languages & Core**
 
 <p>
-<img src="[https://skillicons.dev/icons?i=cpp,go,python,typescript,javascript,java,bash&theme=dark](https://skillicons.dev/icons?i=cpp,go,python,typescript,javascript,java,bash\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=cpp,go,python,typescript,javascript,java,bash&theme=dark(https://skillicons.dev/icons?i=cpp,go,python,typescript,javascript,java,bash\&theme=dark)" />
 </p>
 
 **Frontend & Product Engineering**
